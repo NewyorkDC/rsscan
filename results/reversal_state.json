@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "trend150": false,
  "ftd_recent": false,
  "ftd_date": "2026-04-08",
- "ftd_state": "RALLY",
- "spy_dd": -10.5,
- "breadth_escape": true,
- "breadth_pct": 31.51,
- "breadth_sm20": 47.62,
+ "ftd_state": "CORRECTION",
+ "spy_dd": -11.6,
+ "breadth_escape": false,
+ "breadth_pct": 23.7,
+ "breadth_sm20": 45.95,
  "breadth_min60": 19.07,
- "count": 1
+ "count": 0
 }
